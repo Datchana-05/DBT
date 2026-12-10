@@ -4,7 +4,7 @@ snapshots:
     relation: ref('src_gold_items')
     config:
       target_schema: gold
-      target_database: {{ target.catalog}}
+      target_database: '{{ target.catalog}}'
       unique_key: id
       strategy: timestamp
       updated_at: Timestamp
