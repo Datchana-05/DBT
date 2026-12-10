@@ -1,5 +1,21 @@
 
+# target/
+# dbt_packages/
+# logs/
+# .env
+# dbt files
+
 target/
 dbt_packages/
 logs/
+dbt.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment files and credentials
 .env
+profiles.yml
