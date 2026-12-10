@@ -35,6 +35,10 @@ models:
     bronze:
       +materialized: table
       schema: bronze
+
+    silver:
+      schema: silver
+      +materialized: table
     
 seeds:
   dbt_datch:

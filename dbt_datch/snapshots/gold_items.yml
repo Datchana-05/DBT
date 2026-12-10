@@ -1,0 +1,11 @@
+# scd type 2 testing
+snapshots:
+  - name: gold_items
+    relation: ref('src_gold_items')
+    config:
+      target_schema: gold
+      target_database: dbt_project1
+      unique_key: id
+      strategy: timestamp
+      updated_at: Timestamp
+      dbt_valid_to_current: "to_date('9999-12-31')"
