@@ -19,3 +19,7 @@ venv/
 # Environment files and credentials
 .env
 profiles.yml
+sources.yml
+dbt_project.yml
+.user.yml
+gold_items.yml
